@@ -1,0 +1,11 @@
+{
+	"python.testing.pytestArgs": [
+		"tests",
+		"-s",
+		"--capture=tee-sys",
+		"-v",
+		"--capture=no"
+	],
+	"python.testing.unittestEnabled": false,
+	"python.testing.pytestEnabled": true
+}
